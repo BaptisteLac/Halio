@@ -3,7 +3,7 @@
 **Quand partir, où aller, quoi utiliser : une PWA de pêche en bateau pour le Bassin d'Arcachon.**
 *A fishing companion PWA for boat anglers in the Arcachon Bay (France).*
 
-Live: [pecheboard.vercel.app](https://pecheboard.vercel.app) · used by a small group of beta testers
+Live: [pecheboard.vercel.app](https://pecheboard.vercel.app)
 
 ## What it does
 - **Fishing score (0-100) and fishing windows** for each day, combining weather, swell, tides, tidal coefficient and solunar periods.
